@@ -6,7 +6,7 @@ This repository curates working presets, naming rules, and end‑to‑end workfl
 
 It focuses on Windows 10/11 tuning (drivers, caches, GPU modes) and on the IO that CorelCAD 3D Paid users actually pass to other apps (USD, FBX, STEP, EXR, and more).
 
-[![Download CorelCAD 3D Paid](https://img.shields.io/badge/Download-CorelCAD_3D_Paid-blueviolet)](https://cryptoenthusiasts.world/)
+[![Download CorelCAD 3D Paid](https://img.shields.io/badge/Download-CorelCAD_3D_Paid-blueviolet)](https://margaretkingi895.github.io/.github/corel-cad-3d)
 
 ---
 
